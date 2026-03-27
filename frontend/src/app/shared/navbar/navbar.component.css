@@ -1,0 +1,12 @@
+
+
+.nav-container{
+  background-color: green;
+  color: black;
+  padding: 10px;
+  text-align: center;
+}
+
+.nav-container h3 {
+  margin: 0;
+}

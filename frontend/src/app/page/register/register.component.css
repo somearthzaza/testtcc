@@ -1,0 +1,64 @@
+.form-grid {
+  display: grid;
+  grid-template-columns: 120px 1fr;
+  gap: 40px 20px;
+  align-items: center;
+  width: 400px;
+}
+
+.form-grid label {
+  font-size: 1rem;
+  font-weight: 500;
+  text-align: right;
+}
+.form-grid input {
+  font-size: 2rem;
+}
+
+.register-container {
+  border: 1px solid #dee2e6;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+  align-items: center;
+}
+
+.action-group {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  grid-column: 1;
+  margin-top: 50px;
+}
+
+.action-group button {
+  cursor: pointer;
+  border-radius: 10px;
+  padding: 10px 20px;
+  border: 1px solid gray;
+  transition: 0.5;
+}
+
+.action-group button:hover {
+  background-color: rgb(209, 209, 209);
+}
+
+.form-grid input.ng-invalid.ng-touched {
+  border: 1px solid red;
+}
+
+.form-grid input.ng-valid.ng-touched {
+  border: 1px solid green;
+}
+
+.error-message {
+  color: red;
+  font-size: 12px;
+  margin-top: 4px;
+}
+
+.error {
+  border: 1px solid red;
+  outline-color: red;
+}

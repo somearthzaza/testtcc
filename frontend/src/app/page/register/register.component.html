@@ -1,0 +1,45 @@
+<form [formGroup]="formData" (ngSubmit)="onClickRegister()">
+  <div class="register-container">
+    <div class="form-grid">
+      <label for="user">User</label>
+      <input
+        type="text"
+        name="user"
+        id="user"
+        formControlName="username"
+        [class.error]="formData.get('username')?.invalid && formData.get('username')?.touched" />
+      <label for="password">Password</label>
+      <div>
+        <input
+          type="password"
+          name="password"
+          id="password"
+          formControlName="password"
+          [class.error]="formData.get('password')?.invalid && formData.get('password')?.touched" />
+        @if (formData.get('password')?.hasError('minlength') && formData.get('password')?.touched) {
+          <small class="error-message"> รหัสผ่านสั้นเกินไป </small>
+        }
+      </div>
+      <label for="confirmPassword">Confirm Password</label>
+      <div>
+        <input
+          type="password"
+          name="confirmPassword"
+          id="confirmPassword"
+          formControlName="confirmPassword"
+          [class.error]="
+            formData.get('confirmPassword')?.invalid && formData.get('confirmPassword')?.touched
+          " />
+        @if (
+          formData.get('confirmPassword')?.hasError('passwordMismatch') &&
+          formData.get('confirmPassword')?.touched
+        ) {
+          <small class="error-message"> รหัสผ่านไม่ตรงกัน </small>
+        }
+      </div>
+    </div>
+    <div class="action-group">
+      <button type="submit">สมัครสมาชิก</button>
+    </div>
+  </div>
+</form>

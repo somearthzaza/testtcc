@@ -1,0 +1,24 @@
+<form [formGroup]="formData" (ngSubmit)="onClickLogin()">
+  <div class="login-container">
+    <div class="form-grid">
+      <label for="username">User</label>
+      <input
+        type="text"
+        name="username"
+        id="username"
+        formControlName="username"
+        [class.error]="formData.get('username')?.invalid && formData.get('username')?.touched" />
+      <label for="password">Password</label>
+      <input
+        type="password"
+        name="password"
+        id="password"
+        formControlName="password"
+        [class.error]="formData.get('password')?.invalid && formData.get('password')?.touched" />
+    </div>
+    <div class="action-group">
+      <button type="submit">ลงชื่อเข้าใช้งาน</button>
+      <a routerLink="/register">สมัครสมาชิก</a>
+    </div>
+  </div>
+</form>

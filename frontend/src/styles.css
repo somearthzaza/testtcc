@@ -1,0 +1,8 @@
+/* You can add global styles to this file, and also import other style files */
+
+* {
+  /*base font size is 16px*/
+  font-size: 16px;
+  margin: 0;
+  box-sizing: border-box;
+}
